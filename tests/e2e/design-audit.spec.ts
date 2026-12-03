@@ -36,7 +36,7 @@ test("contact offers email when online enquiries are off and cannot fake a confi
   await page.goto("/contact?sent=1");
   await expect(page.getByRole("button", { name: "Send enquiry" })).toHaveCount(0);
   await expect(page.getByRole("textbox", { name: "Name", exact: true })).toHaveCount(0);
-  await expect(page.getByRole("link", { name: "Email hello@technocient.ai" })).toHaveAttribute("href", /^mailto:hello@technocient\.ai/);
+  await expect(page.getByRole("link", { name: "Email hello@technocient.com" })).toHaveAttribute("href", /^mailto:hello@technocient\.com/);
   await expect(page.getByText(/preview|Booking is not enabled/i)).toHaveCount(0);
   await expect(page.locator("iframe")).toHaveCount(0);
   await expect(page.locator('a[href*="example.com"], a[href*="cal.com/example"]')).toHaveCount(0);

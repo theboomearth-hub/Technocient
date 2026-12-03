@@ -16,15 +16,15 @@ describe("contact flow", () => {
   it("names the operator and contact address without preview wording", () => {
     render(PrivacyPage());
     expect(screen.getByText(/operated by Technocient AI Pvt Ltd/)).toBeVisible();
-    expect(screen.getByRole("link", { name: "hello@technocient.ai" })).toHaveAttribute("href", "mailto:hello@technocient.ai");
+    expect(screen.getByRole("link", { name: "hello@technocient.com" })).toHaveAttribute("href", "mailto:hello@technocient.com");
     expect(screen.queryByText(/preview/i)).not.toBeInTheDocument();
   });
 
   it("offers email instead of an unconfigured form and ignores a forged success parameter", () => {
-    render(<ContactForm enabled={false} email="hello@technocient.ai" initiallySaved />);
+    render(<ContactForm enabled={false} email="hello@technocient.com" initiallySaved />);
     expect(screen.queryByLabelText("Name")).not.toBeInTheDocument();
     expect(screen.queryByRole("button", { name: "Send enquiry" })).not.toBeInTheDocument();
-    expect(screen.getByRole("link", { name: "Email hello@technocient.ai" })).toHaveAttribute("href", "mailto:hello@technocient.ai?subject=Workflow%20enquiry");
+    expect(screen.getByRole("link", { name: "Email hello@technocient.com" })).toHaveAttribute("href", "mailto:hello@technocient.com?subject=Workflow%20enquiry");
     expect(screen.queryByText(/Your test enquiry was saved/)).not.toBeInTheDocument();
     expect(screen.getByRole("link", { name: "How information is handled" })).toHaveAttribute("href", "/privacy");
   });

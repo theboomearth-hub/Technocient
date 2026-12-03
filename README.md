@@ -265,8 +265,8 @@ the responsive route suite, and the office/agent/industry interaction suites.
 ## Business details and enquiry configuration
 
 `site.config.ts` holds the public business details: TechnocientAI, operated by
-Technocient AI Pvt Ltd, at `https://technocient.ai`, contact
-`hello@technocient.ai`. `preview` is `false`, so pages are indexable. Booking,
+Technocient AI Pvt Ltd, at `https://technocient.com`, contact
+`hello@technocient.com`. `preview` is `false`, so pages are indexable. Booking,
 phone, address and LinkedIn are not published; empty fields are not rendered.
 
 Online enquiry delivery is not configured yet. In production the Contact page

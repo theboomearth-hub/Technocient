@@ -12,8 +12,8 @@ describe("siteConfig", () => {
     expect(siteConfig.preview).toBe(false);
     expect(siteConfig.name).toBe("TechnocientAI");
     expect(siteConfig.legalName).toBe("Technocient AI Pvt Ltd");
-    expect(siteConfig.contactEmail).toBe("hello@technocient.ai");
-    expect(siteConfig.domain).toBe("https://technocient.ai");
+    expect(siteConfig.contactEmail).toBe("hello@technocient.com");
+    expect(siteConfig.domain).toBe("https://technocient.com");
     expect(siteConfig.bookingUrl).toBe("");
     expect(siteConfig.social.linkedin).toBe("");
   });
